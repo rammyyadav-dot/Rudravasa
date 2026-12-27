@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-IN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rudravasa | Tailor-made spiritual journeys in India</title>
+<meta name="description" content="Explore sample pilgrimages to Varanasi, Rishikesh, Haridwar, Madurai and Rameswaram. Create a personal travel brief around your pace and interests.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff9ee;color:#40231e;font:16px/1.6 system-ui}header,section,footer{padding:32px 6vw}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}header{padding-block:19px}a{color:inherit;text-decoration:none}nav a:hover,footer a:hover{text-decoration:underline}nav{font-size:15px;font-weight:500}.brand{font: bold 25px Georgia;letter-spacing:2px;display:flex;align-items:center;gap:10px}.brand svg{width:41px}button,.btn{display:inline-block;border:0;border-radius:40px;padding:14px 24px;background:#92381e;color:white;font:600 15px system-ui;cursor:pointer}button:hover,.btn:hover{background:#672419}.hero{position:relative;isolation:isolate;background:#ffdda6;overflow:hidden;padding-block:clamp(85px,9vw,155px)}#art{position:absolute;inset:0 0 0 auto;width:100%;height:100%;z-index:-2}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#ffebc6 1%,#ffebc6ed 25%,transparent 63%);z-index:-1}small{display:block;color:#943d20;font:bold 12px/1.5 system-ui;letter-spacing:2.5px;text-transform:uppercase}h1,h2,h3{font:normal clamp(42px,4vw,70px)/1.04 Georgia;margin:18px 0;letter-spacing:-.045em}h1{font-size:clamp(58px,6.5vw,115px)}i{color:#983c21}.hero p{max-width:min(430px,40vw);font-size:18px;margin:22px 0 32px}section{padding-block:80px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:38px}article{border:1px solid #dfc9af;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#fffdf6}article svg{width:100%;display:block}article div{padding:24px;flex:1}h3{font-size:32px}article button{margin:0 24px 24px;align-self:start}#plan{background:#f3e6d2;display:grid;grid-template-columns:2fr 3fr;gap:6vw}form{display:grid;grid-template-columns:1fr 1fr;gap:18px}label{font-weight:600;font-size:14px}input,select,textarea{width:100%;min-width:0;padding:13px;border:1px solid #bba990;border-radius:8px;background:#fffaf2;color:inherit;font:16px system-ui;margin-top:6px}label{min-width:0}.wide{grid-column:1/-1}dialog{background:#fffaf0;color:inherit;border:0;border-radius:16px;padding:30px;width:min(540px,94vw)}dialog::backdrop{background:#30130ec4}dialog button{margin:5px 4px 5px 0}#summary{white-space:pre-wrap;overflow-wrap:anywhere}details{border-bottom:1px solid #dcc9b0;padding:20px 0}summary{cursor:pointer;font-weight:600}footer{background:#41201c;color:#fff4df}#faq{max-width:1050px;margin:auto}
+@media(max-width:820px){nav{order:3;width:100%;justify-content:center}header{gap:16px}.grid,#plan{grid-template-columns:1fr}.hero{padding:48px 6vw 60vw;background:#ffebc6}.hero p{max-width:460px}.hero:before{background:linear-gradient(#ffebc6,transparent 35%);top:auto;height:75vw}#art{top:auto;height:75vw;width:138%}.brand{font-size:18px;letter-spacing:1px}.brand svg{width:30px}header .btn{padding:12px;font-size:13px}h1{font-size:clamp(43px,11vw,72px)}section{padding-block:50px}nav{font-size:14px;gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header><a class="brand" href="#"><svg viewBox="0 0 50 50" fill="none" stroke="#a44021" stroke-width="2"><circle cx="25" cy="12" r="9" fill="#efa63e" stroke="none"/><path d="M25 40Q7 27 25 10Q43 27 25 40ZM25 40Q6 40 3 19Q22 23 25 40Q44 40 47 19Q28 23 25 40ZM10 45H40"/></svg>RUDRAVASA</a><nav><a href="#journeys">Journeys</a><a href="#plan">Trip planner</a><a href="#faq">Travel FAQs</a></nav><a class="btn" href="#plan">Plan my trip ↗</a></header>
+<main><section class="hero"><svg id="art" viewBox="0 0 1440 660" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Illustration of boats drifting past the ghats of Varanasi at sunrise"></svg>
+<small>Spiritual journeys across India</small><h1>India’s sacred<br>places, <i>your pace.</i></h1><p>Shape a tailor-made pilgrimage around the temples you want to visit, the rituals you hold dear and the time you need to rest.</p><a class="btn" href="#journeys">Explore journeys &nbsp; ↓</a></section>
+<section id="journeys"><small>Suggested itineraries</small><h2>Where will you begin?</h2><div class="grid" id="cards"></div></section>
+<section id="plan"><div><small>Your pilgrimage</small><h2>Plan your journey</h2><p>Create a travel brief to download or share with a travel advisor. Your answers stay in this browser until you choose to share them.</p></div>
+<form id="planner"><label class="wide">Journey<select name="Journey" id="route"></select></label><label>Travel month<input type="month" name="Month"></label><label>Travellers<input type="number" name="Travellers" min="1" required value="2"></label><label>Days<input id="days" type="number" min="1" required name="Days" value="3"></label><label>Pace<select name="Pace"><option>Relaxed</option><option>Moderate</option><option>Active</option></select></label><label class="wide">What matters to you?<textarea rows="3" name="Preferences" placeholder="Starting city, must-see temples, fewer stairs, dietary needs…"></textarea></label><div class="wide"><button>Create my travel brief →</button></div></form></section>
+<section id="faq"><small>Before you travel</small><h2>Common questions</h2>
+<details><summary>Can I change the suggested routes?</summary><p>Yes. Select a journey or choose a custom route, then add your preferred stops and rest days in the planner.</p></details>
+<details><summary>How can I plan for older family members?</summary><p>Note walking limits, step-free access needs and preferred breaks in your brief. Confirm vehicle drop-off points and wheelchair access with each temple before booking.</p></details>
+<details><summary>Does the brief reserve darshan or accommodation?</summary><p>No. The brief is a planning document. Verify temple timings, entry rules, transport, prices and reservations separately before travelling.</p></details></section></main>
+<footer>Rudravasa Tours <a href="#">Back to top ↑</a></footer>
+<dialog id="modal" aria-labelledby="title"><button style="float:right" onclick="this.parentNode.close()">Close</button><h3 id="title"></h3><div id="summary"></div><div id="actions"></div></dialog>
+<script>
+const journeys=[
+['Varanasi','Uttar Pradesh','Follow the Ganges from a quiet dawn boat ride to the evening aarti.',['Arrive and settle in. Watch Ganga Aarti at Dashashwamedh Ghat.','Take a sunrise boat ride if river conditions allow. Visit Kashi Vishwanath and rest after lunch.','Explore Sarnath before departure.']],
+['Haridwar & Rishikesh','Uttarakhand','Pair the evening lamps at Har Ki Pauri with a slower stay in the foothills.',['Arrive in Haridwar for evening aarti at Har Ki Pauri.','Travel to Rishikesh and explore the riverside near Ram Jhula.','Allow time for meditation and a visit to Triveni Ghat.','Enjoy a quiet morning before leaving.']],
+['Madurai & Rameswaram','Tamil Nadu','Trace a temple route from Madurai’s painted towers to the shores of Pamban Island.',['Arrive in Madurai and explore the streets around Meenakshi Temple.','Visit Meenakshi Temple and take a relaxed afternoon.','Travel to Rameswaram and rest near the coast.','Visit Ramanathaswamy Temple and Agni Theertham.','Return to Madurai for onward travel.']]];
+function scene(n){
+let seed=42,rand=()=> (seed=seed*16807%2147483647)/2147483647;
+let s='',rect=(x,y,w,h,c)=>s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'"/>',path=(d,c)=>s+='<path d="'+d+'" fill="'+c+'"/>';
+const [sky,mid,far,near,water]=[['#ffe2aa','#ffaf64','#d47743','#672d27','#e99659'],['#ffecd0','#c4cbb0','#70978d','#20494b','#73aca4'],['#ffe4bd','#eda583','#bb6361','#622b40','#e39274']][n];
+s='<defs><linearGradient id="sky'+n+'" x2="0" y2="1"><stop stop-color="'+sky+'"/><stop offset="1" stop-color="'+mid+'"/></linearGradient></defs>';
+rect(0,0,1440,460,'url(#sky'+n+')');
+s+='<circle cx="925" cy="242" r="102" fill="#fff4be"/>';
+for(let i=0;i<35;i++)rect(550+rand()*900,80+rand()*300,rand()*200,rand()*4,'#fff6cb55');
+for(let j=0;j<3;j++){
+let d='M0 455';for(let x=0;x<1500;x+=40)d+=' L'+x+' '+(355+j*34-35*Math.sin(x/83+j)-rand()*23-(n===1?125:0));path(d+'V460H0Z',far+['45','77','aa'][j])}
+rect(0,450,1440,210,water);
+for(let i=0;i<540;i++){let x=rand()*1440,y=450+rand()*210;rect(x,y,rand()*65,rand()*4,Math.abs(x-910)<rand()*125?'#fff0aa':i%2?near+'33':'#fff2bb55')}
+for(let i=0;i<13;i++){let x=690+rand()*400,y=100+rand()*170;s+='<path transform="translate('+x+' '+y+') scale('+(rand()+.35)+')" d="M-12 -4Q-3 -4 0 2Q4 -5 12 -5Q4 -2 0 5Z" fill="'+near+'"/>'}
+function tower(x,y,h,w,c){
+s+='<g transform="translate('+x+' '+y+') scale('+w/100+' '+h/200+')">';
+path('M-48 200Q-45 109 0 32Q45 109 48 200Z',c);
+for(let j=0;j<10;j++){let a=14+j*4;rect(-a,65+j*15,a*2, n===2?10:4,near)}
+for(let j=-2;j<=2;j++)path('M'+j*18+' 200L0 38L'+(j*18+5)+' 200',near+'88');
+rect(-13,37,26,11,near);rect(-2,0,4,40,near);path('M0 0L42 9L0 18','#cc4219');s+='</g>'}
+for(let i=0;i<15;i++){
+let x=960+i*35,y=421-i*9-rand()*58;
+rect(x,y,65,450-y,far);rect(x-3,y,72,6,near);if(i%3===1)tower(x+24,y,65+rand()*120,48,far)}
+tower(1215,323,258,124,far);tower(1350,271,174,96,far);
+for(let i=0;i<8;i++){
+let x=950+i*65,y=424-i*17-rand()*40,c=i%2?far:mid;
+rect(x,y,88,460-y,c);rect(x+64,y,24,460-y,near);rect(x-4,y-6,98,8,near);
+for(let a=0;a<3;a++)for(let b=y+18;b<445;b+=35)s+='<path transform="translate('+(x+6+a*20)+' '+b+')" d="M0 18V0Q6 -12 12 0V18Z" fill="'+near+'"/>'}
+for(let i=0;i<16;i++)rect(930+i*33,442+i*6,560,7,i%2?near:far);
+function boat(x,y,k){s+='<g transform="translate('+x+' '+y+') scale('+k+')" fill="'+near+'"><path d="M-98 -21Q0 0 99 -24L69 0H-70Z M-13 -9L-8 -40Q0 -48 6 -36L12 -8Z"/><circle cx="-3" cy="-48" r="7"/><path d="M-20 -36L55 9" stroke="'+near+'" stroke-width="4"/><path opacity=".35" d="M-76 6H78L23 11H-54L35 17H-28Z"/></g>'}
+boat(780,501,.4);boat(1020,578,1);boat(1330,630,1.45);return s}
+const el=id=>document.getElementById(id),route=el('route'),modal=el('modal'),actions=el('actions'),summary=el('summary');
+el('art').innerHTML=scene(0);
+function show(title,body){
+el('title').textContent=title;summary.textContent=body;actions.replaceChildren();modal.showModal()}
+function action(label,fn){let b=document.createElement('button');b.textContent=label;b.onclick=fn;actions.append(b)}
+journeys.forEach(([name,state,desc,list],i)=>{
+route.add(new Option(name,name));
+let card=document.createElement('article');
+card.innerHTML='<svg aria-hidden="true" viewBox="640 35 800 600">'+scene(i).replaceAll('sky'+i,'card'+i)+'</svg><div><small>'+state+' · '+list.length+' days</small><h3>'+name+'</h3><p>'+desc+'</p></div><button>View itinerary →</button>';
+card.querySelector('button').onclick=()=>{
+show(name,list.map((day,j)=>'Day '+(j+1)+' — '+day).join('\n\n')+'\n\n');
+action('Personalise this trip',()=>{route.selectedIndex=i;route.onchange();modal.close();location.hash='plan';route.focus({preventScroll:true})})};
+el('cards').append(card)});
+route.add(new Option('Custom route','Custom route'));
+route.onchange=()=>el('days').value=journeys[route.selectedIndex]?.[3].length||3;
+el('planner').onsubmit=e=>{
+e.preventDefault();
+let brief='Rudravasa · Travel brief\n\n'+Array.from(new FormData(e.target),([key,value])=>key+': '+(value.trim()||'Flexible')).join('\n')+'\n\n';
+let trip=journeys[route.selectedIndex];
+if(trip)brief+='Original sample route (adjust to requested duration)\n'+trip[3].map((v,i)=>'Day '+(i+1)+' — '+v).join('\n')+'\n\n';
+show('Your trip',brief);
+action('Download brief',()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([brief],{type:'text/plain;charset=utf-8'}));a.download='Rudravasa-trip.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)});
+action('Share by email',()=>location.href='mailto:?subject=Rudravasa%20travel%20brief&body='+encodeURIComponent(brief))};
+</script></html>
