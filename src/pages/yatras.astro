@@ -1,0 +1,30 @@
+---
+import Layout from '../Layout.astro'
+import {circuits,pages} from '../catalog'
+---
+<Layout title="Find your yatra" description="Explore India's sacred routes by tradition, arrival city and time away.">
+<div class="fields">
+<label>Tradition<select id="faith"><option value="">All traditions</option>{[...new Set(circuits.map(c=>c.faith))].map(f=><option>{f}</option>)}</select></label>
+<label>Gateway<select id="city"><option value="">All gateways</option>{[...new Set(circuits.map(c=>c.city))].map(f=><option>{f}</option>)}</select></label>
+<label>Length<select id="duration"><option value="">Any length</option><option value="short">Up to 5 nights</option><option value="long">6 nights or more</option></select></label>
+</div>
+<p aria-live="polite" id="count">{circuits.length} journeys</p>
+<div class="tiles">{circuits.map(c=><article data-faith={c.faith} data-city={c.city} data-duration={c.nights<=5?'short':'long'}>
+<small>{c.faith}　·　{c.season}</small><h2><a href={c.url}>{c.name}</a></h2>
+<strong>{c.nights} nights from {c.city}</strong><p>{c.note}</p>
+<a href={'/concierge/?trip='+encodeURIComponent(c.name)}>Plan this journey →</a></article>)}</div>
+<div id="gateways"><h2>Arrival guides</h2>{pages.filter(p=>p.url.startsWith('/gateways/')).map(p=><p><a href={p.url}>{p.h1} →</a></p>)}</div>
+</Layout>
+<script>
+const filters=Array.from(document.querySelectorAll('select'))
+function update(){
+ let count=0
+ document.querySelectorAll<HTMLElement>('article').forEach(card=>{
+ card.hidden=filters.some(f=>f.value&&card.dataset[f.id]!==f.value)
+ if(!card.hidden) count++
+ })
+ document.querySelector('#count')!.textContent=count?count+(count===1?' journey':' journeys'):'No matches. Try a different gateway or length.'
+}
+filters.forEach(f=>f.onchange=update)
+update()
+</script>

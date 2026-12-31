@@ -1,0 +1,29 @@
+---
+const {title,description}=Astro.props
+---
+<html lang="en-IN"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width"/>
+<title>{title} | Rudravasa</title><meta name="description" content={description}/>
+<meta name="robots" content="noindex"/><link rel="canonical" href={new URL(Astro.url.pathname,Astro.site)}/>
+<link rel="stylesheet" href="/style.css"/>
+</head><body>
+<header><a class="brand" href="/">Rudravasa</a><nav><a href="/yatras/">Yatras</a><a href="/#destinations">Destinations</a><a href="/yatras/#gateways">Gateways</a><a href="/concierge/">Concierge</a></nav></header>
+<main><div class="intro"><small>RUDRAVASA　 /　 PRIVATE JOURNEYS</small><h1>{title}</h1><p>{description}</p></div>
+<section><slot/></section></main>
+<footer><a href="/">Rudravasa</a><a href="/concierge/">Prepare an enquiry →</a></footer>
+</body></html>
+<style is:global>
+.brand{font:600 28px var(--font-display)}
+.intro{padding:5rem 6%;color:white;background:linear-gradient(90deg,#061e3af5,#061e3a50),url(/assets/river.webp) center 53%/cover}
+.intro h1{color:white;margin:12px 0;font-size:clamp(38px,6vw,76px)}
+.intro small{letter-spacing:2px;color:#ffe0aa}
+.intro p{max-width:530px;color:white}
+.tiles,.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px}
+.tiles article,.fields{padding:24px;background:white;border:1px solid #ded8cd;border-radius:12px}
+.tiles article{display:flex;flex-direction:column;align-items:start}
+.tiles article[hidden]{display:none}
+.tiles p{flex:1}
+.tiles a,#gateways a{color:#884018;text-decoration:underline;text-underline-offset:4px}
+.fields label{display:grid;gap:6px;min-width:0}
+.fields :is(select,input){width:100%;min-width:0;padding:12px;border:1px solid #cbc8c2;border-radius:6px;font:inherit}
+</style>

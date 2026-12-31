@@ -1,0 +1,44 @@
+---
+import Layout from '../Layout.astro'
+import {circuits,phone} from '../catalog'
+---
+<Layout title="Your private journey" description="Prepare a brief for your family or travel advisor. Prices and availability require confirmation.">
+<form class="fields" data-phone={phone}>
+<label>Journey<select name="Journey"><option>Custom route</option>{circuits.map(c=><option>{c.name}</option>)}</select></label>
+<label>Travel window<input name="Dates" maxlength="80" placeholder="Flexible dates or festival"/></label>
+<label>Guests, including seniors<input type="number" min="1" required name="Guests" value="2"/></label>
+<label>Seniors<input type="number" min="0" required name="Seniors" value="0"/></label>
+<label>Preferred stay<select name="Stay"><option>Flexible</option><option>Ashram</option><option>Heritage</option><option>Sanctuary</option></select></label>
+<label>Preferred callback time<input name="Callback" placeholder="Day, time and time zone" maxlength="80"/></label>
+<button type="submit" value="save">Download brief</button>
+<button type="submit" value="share">{phone?'Enquire via WhatsApp':'Choose WhatsApp recipient'}</button>
+</form>
+<p>Your brief stays in this browser until you download or share it. Leave out medical records and identity documents. A callback requires confirmation from your advisor.</p>
+<noscript>Enable JavaScript to prepare a brief.</noscript>
+</Layout>
+<script>
+const form=document.querySelector('form')!
+const trip=new URLSearchParams(location.search).get('trip')
+const select=form.querySelector('select')!
+if(trip&&Array.from(select.options).some(o=>o.value===trip)) select.value=trip
+const seniors=form.querySelector<HTMLInputElement>('[name=Seniors]')!
+form.oninput=()=>seniors.setCustomValidity('')
+form.onsubmit=e=>{
+ e.preventDefault()
+ const data=new FormData(form)
+ if(Number(data.get('Seniors'))>Number(data.get('Guests'))){
+ seniors.setCustomValidity('Include seniors in the total guest count.')
+ form.reportValidity()
+ return
+ }
+ const message=encodeURIComponent(['Rudravasa • Private journey',...Array.from(data,([k,v])=>k+' – '+(v||'Flexible'))].join('\n'))
+ if((e.submitter as HTMLButtonElement)?.value==='share'){
+ window.open('https://wa.me/'+form.dataset.phone+'?text='+message,'_blank','noopener')
+ }else{
+ const link=document.createElement('a')
+ link.download='Rudravasa-brief.txt'
+ link.href='data:text/plain;charset=utf-8,'+message
+ link.click()
+ }
+}
+</script>

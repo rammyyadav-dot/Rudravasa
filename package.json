@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"build":"python3 prepare.py && astro build","preview":"astro preview"},"dependencies":{"astro":"^6.4.8","zod":"^4.6.7"}}

@@ -1,0 +1,282 @@
+{
+  "/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/varanasi/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/bodh-gaya/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/amritsar/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/ayodhya/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/prayagraj/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/rajgir/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/vaishali/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/kushinagar/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/shravasti/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/patna-sahib/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/haridwar/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/rishikesh/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/mathura/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/destinations/nalanda/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/kashi-the-sangam/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/tours/kashi-the-sangam-from-varanasi/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/b2b/kashi-the-sangam-for-agents/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/the-buddhist-heartland/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/tours/the-buddhist-heartland-from-patna/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/b2b/the-buddhist-heartland-for-agents/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/jain-tirthas-of-bihar/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/tours/jain-tirthas-of-bihar-from-patna/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/punjab-gurdwaras/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/tours/punjab-gurdwaras-from-delhi/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/b2b/punjab-gurdwaras-for-agents/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/dargahs-of-north-india/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/tours/dargahs-of-north-india-from-delhi/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/shrines-of-tamil-nadu/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/tours/shrines-of-tamil-nadu-from-chennai/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/ganga-ashram-stays/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/tours/ganga-ashram-stays-from-delhi/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/circuits/char-dham/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/gateways/delhi-to-varanasi/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  },
+  "/gateways/patna-to-bodh-gaya/": {
+    "pace_score": null,
+    "mobility_rating": null,
+    "stay_tiers": [],
+    "blackout_windows": null,
+    "buffer_hours": null,
+    "privacy_level": null
+  }
+}
